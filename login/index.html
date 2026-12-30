@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hall Monitor</title>
+    <script>
+      (function () {
+        var base = /\.github\.io$/.test(location.hostname) ? "/" + location.pathname.split("/")[1] + "/" : "/";
+        var raw = location.search.indexOf("?next=") === 0 ? location.search.slice(6) : "/";
+        var next = raw.charAt(0) === "/" && raw.charAt(1) !== "/" && raw.indexOf("/login") !== 0 ? raw : "/";
+        location.replace(base + next.slice(1));
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
